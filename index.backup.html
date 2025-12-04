@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Cosy Coffee Shop • Parentis-en-Born | Café, Chocolats & Smoothies</title>
+    <meta name="description"
+        content="Coffee shop cosy à Parentis-en-Born. Lattes, chocolats chauds, smoothies et douceurs maison. Boisson éphémère tous les 15 jours. WiFi gratuit & espace coworking.">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Coffee beans animations -->
+    <div class="coffee-bean" style="top:10%;left:5%"></div>
+    <div class="coffee-bean" style="top:60%;right:10%"></div>
+    <div class="coffee-bean" style="bottom:20%;left:15%"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#accueil" class="logo">
+                    <img src="images/logo.png" alt="Le Cosy Coffee Shop" class="logo-img">
+                    <span class="logo-text">LE COSY</span>
+                </a>
+                <nav class="nav">
+                    <ul class="nav-list" id="navList">
+                        <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                        <li><a href="#apropos" class="nav-link">À propos</a></li>
+                        <li><a href="#menu" class="nav-link">Menu</a></li>
+                        <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                        <li><a href="avis.html" class="nav-link">Avis</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tag">☕ Coffee Shop à Parentis</span>
+                <h1 class="hero-title">Votre pause douceur<br>au <span class="highlight">cœur de Parentis</span></h1>
+                <p class="hero-subtitle">Savourez l'instant, un latte à la fois.<br>Ici, chaque tasse raconte une
+                    histoire, chaque sourire réchauffe le cœur.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Découvrir la carte</a>
+                    <a href="#contact" class="btn btn-secondary">Nous trouver</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section class="about" id="apropos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Notre Histoire</span>
+                <h2 class="section-title">Bienvenue au Cosy</h2>
+                <p class="section-subtitle">Un coffee shop où chaque moment devient un souvenir</p>
+            </div>
+
+            <div class="about-description">
+                <p>Niché au cœur de <strong>Parentis-en-Born</strong>, Le Cosy est bien plus qu'un simple coffee shop.
+                    C'est un véritable havre de paix où le temps ralentit, où les arômes du café fraîchement torréfié se
+                    mêlent aux conversations chaleureuses.</p>
+                <p><strong>On ne sert pas que du café, on sert aussi des sourires</strong> ✨</p>
+            </div>
+
+            <div class="special-mention" data-aos="fade-up">
+                <h3>🌟 Nouveautés & Événements</h3>
+                <p>
+                    <strong>✨ Boisson éphémère tous les 15 jours !</strong><br>
+                    Découvrez notre création du moment, unique et limitée.<br><br>
+                    <strong>🎉 Animations locales régulières</strong><br>
+                    Suivez-nous sur <a href="https://www.instagram.com/cosycoffeeshop/" target="_blank"
+                        style="color:var(--choco-fonce);font-weight:600">@cosycoffeeshop</a> pour ne rien manquer !
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">☕</div>
+                    <h3 class="feature-title">Café Premium</h3>
+                    <p class="feature-text">Grains sélectionnés et torréfiés avec soin</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">🍰</div>
+                    <h3 class="feature-title">Fait Maison</h3>
+                    <p class="feature-text">Pâtisseries préparées chaque jour avec passion</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">📶</div>
+                    <h3 class="feature-title">WiFi Gratuit</h3>
+                    <p class="feature-text">Espace coworking cosy pour travailler</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">💚</div>
+                    <h3 class="feature-title">Ambiance Zen</h3>
+                    <p class="feature-text">Un lieu où chacun se sent comme à la maison</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Accordion -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Notre Carte</span>
+                <h2 class="section-title">Découvrez nos Douceurs</h2>
+                <p class="section-subtitle">Des créations gourmandes préparées avec passion</p>
+            </div>
+
+            <div class="menu-accordion" id="menuAccordion">
+                <!-- Boissons Chaudes -->
+                <div class="menu-accordion-item">
+                    <div class="menu-accordion-header">
+                        <div class="menu-accordion-title">
+                            <span class="menu-icon">☕</span>
+                            <span>Boissons Chaudes Classiques</span>
+                        </div>
+                        <span class="menu-accordion-icon">▼</span>
+                    </div>
+                    <div class="menu-accordion-content">
+                        <ul class="menu-items">
+                            <li class="menu-item"><span class="item-name">Espresso / Allongé</span><span
+                                    class="item-price">1,70€</span></li>
+                            <li class="menu-item"><span class="item-name">Double Espresso</span><span
+                                    class="item-price">2,80€</span></li>
+                            <li class="menu-item"><span class="item-name">Noisette</span><span
+                                    class="item-price">2,00€</span></li>
+                            <li class="menu-item"><span class="item-name">Macchiato</span><span
+                                    class="item-price">3,40€</span></li>
+                            <li class="menu-item"><span class="item-name">Mochaccino</span><span
+                                    class="item-price">3,30€</span></li>
+                            <li class="menu-item"><span class="item-name">Cappuccino</span><span
+                                    class="item-price">3,30€</span></li>
+                            <li class="menu-item"><span class="item-name">Latte</span><span
+                                    class="item-price">3,30€</span></li>
+                            <li class="menu-item"><span class="item-name">Café Viennois</span><span
+                                    class="item-price">3,90€</span></li>
+                            <li class="menu-item featured"><span class="item-name">⭐ Café Bonbon</span><span
+                                    class="item-price">3,90€</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Chocolats -->
+                <div class="menu-accordion-item">
+                    <div class="menu-accordion-header">
+                        <div class="menu-accordion-title">
+                            <span class="menu-icon">🍫</span>
+                            <span>Chocolats Chauds</span>
+                        </div>
+                        <span class="menu-accordion-icon">▼</span>
+                    </div>
+                    <div class="menu-accordion-content">
+                        <ul class="menu-items">
+                            <li class="menu-item"><span class="item-name">Chocolat Chaud</span><span
+                                    class="item-price">3,30€</span></li>
+                            <li class="menu-item"><span class="item-name">Chocolat Viennois</span><span
+                                    class="item-price">4,60€</span></li>
+                            <li class="menu-item featured"><span class="item-name">⭐ Chocolat Bonbon</span><span
+                                    class="item-price">3,90€</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Thés -->
+                <div class="menu-accordion-item">
+                    <div class="menu-accordion-header">
+                        <div class="menu-accordion-title">
+                            <span class="menu-icon">🍵</span>
+                            <span>Thés & Infusions</span>
+                        </div>
+                        <span class="menu-accordion-icon">▼</span>
+                    </div>
+                    <div class="menu-accordion-content">
+                        <ul class="menu-items">
+                            <li class="menu-item"><span class="item-name">Compagnie des Thés Bayonne</span><span
+                                    class="item-price">3,90€</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Latte Chill -->
+                <div class="menu-accordion-item">
+                    <div class="menu-accordion-header">
+                        <div class="menu-accordion-title">
+                            <span class="menu-icon">🧊</span>
+                            <span>Latte Chill</span>
+                        </div>
+                        <span class="menu-accordion-icon">▼</span>
+                    </div>
+                    <div class="menu-accordion-content">
+                        <ul class="menu-items">
+                            <li class="menu-item"><span class="item-name">Chaï Latte</span><span
+                                    class="item-price">4,50€</span></li>
+                            <li class="menu-item"><span class="item-name">Dirty Chaï Latte</span><span
+                                    class="item-price">4,90€</span></li>
+                            <li class="menu-item"><span class="item-name">Matcha Latte</span><span
+                                    class="item-price">4,50€</span></li>
+                            <li class="menu-item"><span class="item-name">Matcha Vanilla</span><span
+                                    class="item-price">4,90€</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Les Généreuses -->
+                <div class="menu-accordion-item">
+                    <div class="menu-accordion-header">
+                        <div class="menu-accordion-title">
+                            <span class="menu-icon">🤤</span>
+                            <span>Les Généreuses</span>
+                        </div>
+                        <span class="menu-accordion-icon">▼</span>
+                    </div>
+                    <div class="menu-accordion-content">
+                        <ul class="menu-items">
+                            <li class="menu-item"><span class="item-name">Cosy'Tella</span><span
+                                    class="item-price">4,90€</span></li>
+                            <li class="menu-item"><span class="item-name">Cosy'Bueno</span><span
+                                    class="item-price">4,90€</span></li>
+                            <li class="menu-item"><span class="item-name">Cosy'Pistachio</span><span
+                                    class="item-price">4,90€</span></li>
+                            <li class="menu-item"><span class="item-name">Cosy'Mel</span><span
+                                    class="item-price">4,90€</span></li>
+                            <li class="menu-item featured"><span class="item-name">⭐ Cosy'Cookie</span><span
+                                    class="item-price">4,90€</span></li>
+                            <li class="menu-item featured"><span class="item-name">⭐ Cosy'Marshmallow</span><span
+                                    class="item-price">4,90€</span></li>
+                        </ul>
+                        <div class="menu-note">
+                            <strong>Options :</strong> Format XXL +0,80€ | Version Déca +0,30€ | Lait végétal/sirop
+                            +0,30€
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Milkshakes -->
+                <div class="menu-accordion-item">
+                    <div class="menu-accordion-header">
+                        <div class="menu-accordion-title">
+                            <span class="menu-icon">🥤</span>
+                            <span>Milkshakes</span>
+                        </div>
+                        <span class="menu-accordion-icon">▼</span>
+                    </div>
+                    <div class="menu-accordion-content">
+                        <ul class="menu-items">
+                            <li class="menu-item"><span class="item-name">Milkshake<small>Vanille, Fraise, Chocolat,
+                                        Caramel, Cookie, Pistache</small></span><span class="item-price">5,50€</span>
+                            </li>
+                            <li class="menu-item featured"><span class="item-name">⭐ Milkshake Extra<small>Kinder Bueno,
+                                        Oreo, Nutella, Spéculoos</small></span><span class="item-price">5,90€</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Smoothies -->
+                <div class="menu-accordion-item">
+                    <div class="menu-accordion-header">
+                        <div class="menu-accordion-title">
+                            <span class="menu-icon">🍹</span>
+                            <span>Smoothies</span>
+                        </div>
+                        <span class="menu-accordion-icon">▼</span>
+                    </div>
+                    <div class="menu-accordion-content">
+                        <ul class="menu-items">
+                            <li class="menu-item"><span class="item-name">Cosy'Kiss<small>Fraise, Framboise,
+                                        Banane</small></span><span class="item-price">5,50€</span></li>
+                            <li class="menu-item"><span class="item-name">Cosy'Tropic Love<small>Mangue, Ananas,
+                                        Passion</small></span><span class="item-price">5,50€</span></li>
+                            <li class="menu-item"><span class="item-name">Cosy'Colada<small>Ananas, Coco,
+                                        Banane</small></span><span class="item-price">5,50€</span></li>
+                            <li class="menu-item"><span class="item-name">Cosy'Papaya<small>Papaye, Mangue,
+                                        Citron</small></span><span class="item-price">5,50€</span></li>
+                            <li class="menu-item"><span class="item-name">Cosy'Boom<small>Myrtille, Framboise,
+                                        Mûre</small></span><span class="item-price">5,50€</span></li>
+                            <li class="menu-item"><span class="item-name">Cosy'Pop<small>Fraise, Kiwi,
+                                        Pomme</small></span><span class="item-price">5,50€</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Thé Glacé -->
+                <div class="menu-accordion-item">
+                    <div class="menu-accordion-header">
+                        <div class="menu-accordion-title">
+                            <span class="menu-icon">🧃</span>
+                            <span>Thé Glacé Maison</span>
+                        </div>
+                        <span class="menu-accordion-icon">▼</span>
+                    </div>
+                    <div class="menu-accordion-content">
+                        <ul class="menu-items">
+                            <li class="menu-item"><span class="item-name">Thé du moment</span><span
+                                    class="item-price">3,90€</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie -->
+    <section class="gallery" id="galerie">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Photos</span>
+                <h2 class="section-title">Plongez dans notre Univers</h2>
+                <p class="section-subtitle">Découvrez l'ambiance cosy et chaleureuse</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&h=400&fit=crop"
+                        alt="Latte Art" loading="lazy">
+                    <div class="gallery-overlay"><span>Latte Art</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&h=400&fit=crop"
+                        alt="Coffee Corner" loading="lazy">
+                    <div class="gallery-overlay"><span>Coffee Corner</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1501959915551-4e8d30928317?w=600&h=400&fit=crop"
+                        alt="Espace Cosy" loading="lazy">
+                    <div class="gallery-overlay"><span>Espace Cosy</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&h=400&fit=crop"
+                        alt="Chocolat Chaud" loading="lazy">
+                    <div class="gallery-overlay"><span>Chocolat Chaud</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1506619216599-9d16d0903dfd?w=600&h=400&fit=crop"
+                        alt="Pâtisseries" loading="lazy">
+                    <div class="gallery-overlay"><span>Pâtisseries</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=400&fit=crop"
+                        alt="Cappuccino" loading="lazy">
+                    <div class="gallery-overlay"><span>Cappuccino</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1509785307050-d4066910ec1e?w=600&h=400&fit=crop"
+                        alt="Smoothie Bowl" loading="lazy">
+                    <div class="gallery-overlay"><span>Smoothie Bowl</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=600&h=400&fit=crop"
+                        alt="Milkshake" loading="lazy">
+                    <div class="gallery-overlay"><span>Milkshake</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&h=400&fit=crop"
+                        alt="Coworking" loading="lazy">
+                    <div class="gallery-overlay"><span>Coworking</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&h=400&fit=crop"
+                        alt="Thé & Douceurs" loading="lazy">
+                    <div class="gallery-overlay"><span>Thé & Douceurs</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1497636577773-f1231844b336?w=600&h=400&fit=crop"
+                        alt="Matcha Latte" loading="lazy">
+                    <div class="gallery-overlay"><span>Matcha Latte</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=600&h=400&fit=crop"
+                        alt="Viennoiseries" loading="lazy">
+                    <div class="gallery-overlay"><span>Viennoiseries</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1516685018646-549198525c1b?w=600&h=400&fit=crop"
+                        alt="Café Bonbon" loading="lazy">
+                    <div class="gallery-overlay"><span>Café Bonbon</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=600&h=400&fit=crop"
+                        alt="Iced Coffee" loading="lazy">
+                    <div class="gallery-overlay"><span>Iced Coffee</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600&h=400&fit=crop"
+                        alt="Décoration" loading="lazy">
+                    <div class="gallery-overlay"><span>Décoration</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&h=400&fit=crop"
+                        alt="Table" loading="lazy">
+                    <div class="gallery-overlay"><span>Table</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=600&h=400&fit=crop"
+                        alt="Chaï Latte" loading="lazy">
+                    <div class="gallery-overlay"><span>Chaï Latte</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&h=400&fit=crop"
+                        alt="Interior" loading="lazy">
+                    <div class="gallery-overlay"><span>Interior</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?w=600&h=400&fit=crop"
+                        alt="Cookies" loading="lazy">
+                    <div class="gallery-overlay"><span>Cookies</span></div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=600&h=400&fit=crop"
+                        alt="Espresso" loading="lazy">
+                    <div class="gallery-overlay"><span>Espresso</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avis -->
+    <section class="reviews" id="avis">
+        <div class="container" style="text-align:center">
+            <div class="section-header">
+                <span class="section-tag" style="background:rgba(255,255,255,0.2);border-color:white">Témoignages</span>
+                <h2 class="section-title">Ils adorent Le Cosy</h2>
+                <p class="section-subtitle">Vos sourires sont notre plus belle récompense</p>
+            </div>
+            <p style="font-size:1.2rem;color:rgba(255,255,255,0.9);margin-bottom:2rem">
+                Découvrez ce que nos clients disent de nous !
+            </p>
+            <a href="avis.html" class="btn btn-secondary"
+                style="background:white;color:var(--choco-fonce);border:3px solid white">
+                Voir tous les avis
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Venez nous rendre visite</h2>
+                <p class="section-subtitle">On vous attend avec un grand sourire et une bonne tasse !</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-card" data-aos="fade-right">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h3>Adresse</h3>
+                            <p>
+                                10 rue des Sables<br>
+                                40160 Parentis-en-Born<br>
+                                France
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card" data-aos="fade-right" data-aos-delay="100">
+                        <div class="info-icon">🕐</div>
+                        <div class="info-content">
+                            <h3>Horaires</h3>
+                            <p>
+                                <strong>Lun - Ven :</strong> 8h00 - 18h00<br>
+                                <strong>Sam - Dim :</strong> 9h00 - 19h00
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card" data-aos="fade-right" data-aos-delay="200">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <h3>Email</h3>
+                            <p>
+                                <a href="mailto:cosycoffeeparentis@gmail.com"
+                                    style="color:var(--choco);font-weight:600">
+                                    cosycoffeeparentis@gmail.com
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card" data-aos="fade-right" data-aos-delay="300">
+                        <div class="info-icon">✨</div>
+                        <div class="info-content">
+                            <h3>Services</h3>
+                            <p>
+                                WiFi Gratuit 📶<br>
+                                Espace Coworking 💻<br>
+                                Vente à Emporter 🥤
+                            </p>
+
+                            <div class="social-links">
+                                <a href="https://www.instagram.com/cosycoffeeshop/" target="_blank" class="social-link"
+                                    aria-label="Instagram">📷</a>
+                                <a href="https://www.facebook.com/lecosycoffeeshop/" target="_blank" class="social-link"
+                                    aria-label="Facebook">👍</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map" data-aos="fade-left">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2882.7654321098765!2d-1.0772!3d44.3517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDTCsDIxJzA2LjEiTiAxwrAwNCczMzcuOSJX!5e0!3m2!1sfr!2sfr!4v1234567890123!5m2!1sfr!2sfr"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="Le Cosy Logo" class="footer-logo">
+                    <h3>Le Cosy</h3>
+                    <p>Votre coffee shop cosy au cœur de Parentis-en-Born. Café premium, douceurs maison et sourires
+                        garantis ☕💚</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#apropos">À propos</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="avis.html">Avis</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Infos Pratiques</h4>
+                    <ul>
+                        <li>10 rue des Sables, Parentis</li>
+                        <li>Lun-Ven : 8h-18h</li>
+                        <li>Sam-Dim : 9h-19h</li>
+                        <li><a href="mailto:cosycoffeeparentis@gmail.com">Email</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                        <li><a href="cgv.html">CGV</a></li>
+                        <li><a href="politique-confidentialite.html">Confidentialité</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Le Cosy Coffee Shop | Tous droits réservés</p>
+                <p class="powered-by">Site propulsé par <a href="https://kev-akimbo.com" target="_blank"
+                        rel="noopener">KEV AKIMBO</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /images/galerie/
+
+Sitemap: https://www.lecosy-parentis.fr/sitemap.xml

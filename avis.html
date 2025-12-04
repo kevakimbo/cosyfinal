@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avis Clients • Le Cosy Coffee Shop Parentis</title>
+    <meta name="description"
+        content="Découvrez les témoignages de nos clients sur Le Cosy Coffee Shop à Parentis-en-Born">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .reviews-page {
+            min-height: 100vh;
+            padding: 120px 0 80px;
+            background: linear-gradient(135deg, #3E2723 0%, #1A1A1A 100%);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #A8D5BA;
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: #fff;
+            transform: translateX(-5px);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .review-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 2rem;
+            border-radius: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .review-card:hover {
+            transform: translateY(-10px);
+            border-color: #A8D5BA;
+            box-shadow: 0 20px 60px rgba(168, 213, 186, 0.15);
+        }
+
+        .review-stars {
+            color: #FFD700;
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+
+        .review-text {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #A8D5BA, #C8E6D0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: #3E2723;
+            border: 3px solid #fff;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .author-info h4 {
+            color: #fff;
+            margin-bottom: 0.3rem;
+            font-size: 1.1rem;
+        }
+
+        .author-info p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin: 0;
+        }
+
+        .author-info .date {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 0.3rem;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .page-header .section-tag {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.3);
+            color: #fff;
+        }
+
+        .page-header .section-title {
+            color: #fff;
+        }
+
+        .page-header .section-subtitle {
+            color: rgba(255, 255, 255, 0.8);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="Le Cosy Coffee Shop" class="logo-img">
+                    <span class="logo-text">LE COSY</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Reviews Page -->
+    <section class="reviews-page">
+        <div class="container">
+            <a href="index.html#avis" class="back-link">← Retour à l'accueil</a>
+
+            <div class="page-header">
+                <span class="section-tag">Témoignages</span>
+                <h1 class="section-title">Nos clients en parlent le mieux</h1>
+                <p class="section-subtitle">Merci pour vos sourires et votre confiance ☕💚</p>
+            </div>
+
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        "Endroit parfait pour une pause café ! Les viennoiseries sont délicieuses et fraîches.
+                        J'adore venir le matin prendre mon cappuccino avant d'aller au bureau. L'ambiance est vraiment
+                        cosy
+                        et le personnel toujours souriant. Le WiFi gratuit est un vrai plus pour travailler
+                        tranquillement."
+                    </p>
+                    <div class="review-author">
+                        <div class="author-avatar">ML</div>
+                        <div class="author-info">
+                            <h4>Marie Leblanc</h4>
+                            <p>Cliente régulière</p>
+                            <p class="date">Il y a 2 semaines</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        "Le meilleur café de Parentis sans hésiter ! J'ai goûté leur Cosy'Cookie et c'était une tuerie.
+                        Les pâtisseries maison sont exceptionnelles. L'endroit est chaleureux, parfait pour retrouver
+                        des amis ou travailler sur son laptop. Prix très corrects pour la qualité !"
+                    </p>
+                    <div class="review-author">
+                        <div class="author-avatar">TD</div>
+                        <div class="author-info">
+                            <h4>Thomas Dupont</h4>
+                            <p>Amateur de café</p>
+                            <p class="date">Il y a 1 mois</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        "Super découverte ! Le chocolat chaud est incroyable et les smoothies sont frais et délicieux.
+                        Mes enfants adorent les milkshakes, surtout celui au Kinder Bueno. Le cadre est très agréable,
+                        on s'y sent vraiment bien. Je recommande vivement pour une pause gourmande !"
+                    </p>
+                    <div class="review-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <h4>Sophie Martin</h4>
+                            <p>Maman de 2 enfants</p>
+                            <p class="date">Il y a 3 semaines</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        "Lieu idéal pour le coworking ! L'espace est calme, le WiFi fonctionne parfaitement et
+                        le café est excellent. J'apprécie particulièrement les boissons éphémères qu'ils proposent
+                        tous les 15 jours, c'est original et toujours surprenant. Bravo pour le concept !"
+                    </p>
+                    <div class="review-author">
+                        <div class="author-avatar">JB</div>
+                        <div class="author-info">
+                            <h4>Julien Bernard</h4>
+                            <p>Freelance développeur</p>
+                            <p class="date">Il y a 2 mois</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        "Café de qualité et ambiance zen garantie ! Le matcha latte est parfait, pas trop sucré.
+                        Les viennoiseries sont vraiment faites maison et ça se sent. Le personnel est aux petits soins.
+                        C'est mon spot préféré pour me détendre le week-end avec un bon livre."
+                    </p>
+                    <div class="review-author">
+                        <div class="author-avatar">AL</div>
+                        <div class="author-info">
+                            <h4>Anna Lambert</h4>
+                            <p>Amatrice de matcha</p>
+                            <p class="date">Il y a 1 semaine</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">
+                        "Enfin un vrai coffee shop à Parentis ! L'accueil est chaleureux et les produits de qualité.
+                        J'ai testé plusieurs smoothies (le Cosy'Tropic Love est mon préféré) et je n'ai jamais été déçu.
+                        Suivez leur Instagram pour les nouveautés, ça vaut le coup !"
+                    </p>
+                    <div class="review-author">
+                        <div class="author-avatar">LM</div>
+                        <div class="author-info">
+                            <h4>Lucas Moreau</h4>
+                            <p>Habitué du coin</p>
+                            <p class="date">Il y a 3 semaines</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 Le Cosy Coffee Shop | Tous droits réservés</p>
+                <p class="powered-by">Site propulsé par <a href="https://kev-akimbo.com" target="_blank"
+                        rel="noopener">KEV AKIMBO</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
